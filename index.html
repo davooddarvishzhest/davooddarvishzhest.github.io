@@ -19,7 +19,20 @@
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Person",
+        "@id":"https://davooddarvishzhest.github.io/#davood-darvish",
+        "name":"داوود درویش",
+        "jobTitle":"آرایشگر مردانه",
+        "image":"https://davooddarvishzhest.github.io/davood-darvish.jpg",
+        "url":"https://davooddarvishzhest.github.io/",
+        "worksFor":{"@id":"https://davooddarvishzhest.github.io/#barbershop"},
+        "knowsAbout":["آرایش و پیرایش مردانه","کوتاهی مو","فید و سایه‌زنی","اصلاح و فرم‌دهی ریش"]
+      },
+      {
     "@type":"BarberShop",
+    "@id":"https://davooddarvishzhest.github.io/#barbershop",
     "name":"پیرایش ژست",
     "alternateName":"آرایشگاه مردانه پیرایش ژست",
     "description":"پیرایش ژست، آرایشگاه مردانه داوود درویش با ۸ سال سابقه فعالیت، مدارک و گواهی‌های آرایشگری و جواز کسب؛ ارائه خدمات اصلاح مو و ریش در حسین‌آباد مفرح، چهاردانگه تهران.",
@@ -32,7 +45,9 @@
       "addressCountry":"IR"
     },
     "sameAs":["https://www.instagram.com/zhest_barber.shop/"],
-    "founder":{"@type":"Person","name":"داوود درویش"}
+    "founder":{"@id":"https://davooddarvishzhest.github.io/#davood-darvish"}
+      }
+    ]
   }
   </script>
   
