@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://davooddarvishzhest.github.io/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://davooddarvishzhest.github.io/davood-darvish.jpg</image:loc>
+      <image:title>داوود درویش، آرایشگر پیرایش ژست</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://davooddarvishzhest.github.io/work-1.jpg</image:loc>
+      <image:title>نمونه اصلاح فید در پیرایش ژست</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://davooddarvishzhest.github.io/work-2.jpg</image:loc>
+      <image:title>نمونه کوتاهی و فید مو در پیرایش ژست</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://davooddarvishzhest.github.io/work-3.jpg</image:loc>
+      <image:title>نمونه اصلاح فید با طراحی در پیرایش ژست</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://davooddarvishzhest.github.io/work-4.jpg</image:loc>
+      <image:title>نمونه مدل مو و فرم‌دهی ریش در پیرایش ژست</image:title>
+    </image:image>
   </url>
 </urlset>
