@@ -26,4 +26,13 @@
       <image:title>نمونه مدل مو و فرم‌دهی ریش در پیرایش ژست</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://davooddarvishzhest.github.io/davood-darvish.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://davooddarvishzhest.github.io/davood-darvish.jpg</image:loc>
+      <image:title>داوود درویش، آرایشگر مردانه پیرایش ژست</image:title>
+    </image:image>
+  </url>
 </urlset>
